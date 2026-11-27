@@ -12,7 +12,7 @@ Multilingual website for a coffee and brunch restaurant in Miami Platja. It incl
 
 **Stack:** Astro, TypeScript, CSS.
 
-[Website](https://trecemiami.com/es/) · [Repository](https://github.com/EDGAR0407267/tr3c3)
+[Website](https://trecemiami.com/es/)
 
 ### EOLO Bikes
 
@@ -20,4 +20,4 @@ Website for a bicycle shop in Miami Platja, with dedicated pages for bike sales,
 
 **Stack:** Astro, TypeScript, Tailwind CSS.
 
-[Website](https://eolobikes.com) · [Repository](https://github.com/EDGAR0407267/eolo-bikes)
+[Website](https://eolobikes.com)

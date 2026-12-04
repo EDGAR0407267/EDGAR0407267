@@ -4,7 +4,7 @@ Web developer and DAW student in Tarragona, Spain.
 
 I'm interested in web development, design and building websites for real businesses.
 
-## Projects
+## Real Projects
 
 ### TR3C3 Coffee & Brunch
 
